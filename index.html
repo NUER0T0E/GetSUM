@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Independent global satellite trade and downlink operations.">
+  <title>Orbitalis / Global Trade Network</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#overview" aria-label="RailLink home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span>ORBITALIS <b>/</b> TRADE OPS</span>
+      </a>
+      <div class="topbar-meta">
+        <span class="system-state"><i></i> Independent network online</span>
+        <span class="topbar-date">08:42:19 UTC&nbsp;&nbsp; / &nbsp;&nbsp;SUN 23 AUG 2026</span>
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle contrast mode" title="Toggle contrast mode">◐</button>
+        <button class="avatar" type="button" aria-label="Open operator profile">ML</button>
+      </div>
+    </header>
+
+    <aside class="sidebar">
+      <p class="eyebrow">Global control</p>
+      <nav aria-label="Main navigation">
+        <a class="nav-item active" href="#overview"><span class="nav-icon">⊞</span> Overview <kbd>01</kbd></a>
+        <a class="nav-item" href="#terminals"><span class="nav-icon">⌗</span> Ground stations <span class="nav-count">24</span></a>
+        <a class="nav-item" href="#transfers"><span class="nav-icon">⇄</span> Trade downlinks <span class="nav-count warm">7</span></a>
+        <a class="nav-item" href="#incidents"><span class="nav-icon">△</span> Exceptions <span class="nav-count alert">2</span></a>
+      </nav>
+      <p class="eyebrow sidebar-label">Network tools</p>
+      <nav aria-label="Network tools">
+        <a class="nav-item" href="#topology"><span class="nav-icon">⌁</span> Orbital topology</a>
+        <a class="nav-item" href="#audit"><span class="nav-icon">≡</span> Audit log</a>
+        <a class="nav-item" href="#settings"><span class="nav-icon">⚙</span> Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="operator-card">
+          <span class="operator-avatar">ML</span>
+          <span><strong>Mara Lin</strong><small>Regional operator</small></span>
+          <button class="more-button" type="button" aria-label="More operator options">•••</button>
+        </div>
+        <div class="region-select"><span class="status-dot"></span><span><small>Active scope</small><strong>Global trade lanes</strong></span><span>⌄</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <section class="page-intro">
+        <div>
+          <p class="breadcrumb">GLOBAL CONTROL <span>/</span> SATELLITE TRADE OVERVIEW</p>
+          <h1>Good morning, Mara<span class="accent">.</span></h1>
+          <p class="intro-copy">A clear view of orbital assets, ground stations, and trade data moving across every major lane.</p>
+        </div>
+        <div class="intro-actions">
+          <button class="button secondary" id="exportButton"><span>↓</span> Export report</button>
+          <button class="button primary" id="newTransfer"><span>+</span> New trade downlink</button>
+        </div>
+      </section>
+
+      <section class="metrics-grid" aria-label="Network metrics">
+        <article class="metric-card lead-metric"><div class="metric-top"><span>Network availability</span><span class="metric-icon">◉</span></div><strong>99.97<span>%</span></strong><div class="metric-foot"><span class="positive">↑ 0.04%</span><span>vs. last 24h</span><div class="sparkline"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+        <article class="metric-card"><div class="metric-top"><span>Active ground stations</span><span class="metric-icon cyan">⌗</span></div><strong>21<span class="muted-number"> / 24</span></strong><div class="metric-foot"><span class="positive">● 21 operational</span><span>3 standby</span></div><div class="progress-line"><span style="width:88%"></span></div></article>
+        <article class="metric-card"><div class="metric-top"><span>Trade data downlinked</span><span class="metric-icon orange">⇩</span></div><strong>8.42<span class="metric-unit"> PB</span></strong><div class="metric-foot"><span class="positive">↑ 18.6%</span><span>this month</span></div></article>
+        <article class="metric-card"><div class="metric-top"><span>Open exceptions</span><span class="metric-icon red">△</span></div><strong>02</strong><div class="metric-foot"><span class="negative">● 1 high priority</span><span>needs review</span></div></article>
+      </section>
+
+      <section class="azure-panel panel" id="azure-monitor">
+        <div class="azure-heading"><div><p class="eyebrow">Microsoft Azure Monitor</p><h2>Network telemetry preview</h2></div><span class="azure-status"><i></i> Preview data</span><button class="button secondary" id="refreshAzure" type="button"><span>↻</span> Refresh telemetry</button></div>
+        <div class="azure-metrics"><div><small>Aggregate bandwidth</small><strong id="azureBandwidth">2.84 <em>Gbps</em></strong><span class="positive">↑ 6.2% vs. previous hour</span></div><div><small>Outbound egress</small><strong>684.2 <em>TB</em></strong><span>Rolling 30 days</span></div><div><small>Log ingestion</small><strong>418.6 <em>GB</em></strong><span>Last 24 hours</span></div><div><small>Workspace</small><strong class="workspace-name">orbitalis-prod</strong><span>East US 2 · Connected preview</span></div></div>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel map-panel" id="topology">
+          <div class="panel-heading"><div><p class="eyebrow">Live topology</p><h2>Global satellite trade lanes</h2></div><div class="map-legend"><span><i class="legend-dot online"></i> Online</span><span><i class="legend-dot standby"></i> Standby</span><span><i class="legend-dot alert-dot"></i> Exception</span></div></div>
+          <div class="map-canvas" aria-label="Diagram of global satellite trade connectivity">
+            <div class="map-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="route route-a"></div><div class="route route-b"></div><div class="route route-c"></div>
+            <div class="satellite satellite-main" aria-hidden="true"><span class="satellite-body"></span><span class="solar-panel left"></span><span class="solar-panel right"></span><span class="signal-beam"></span></div>
+            <div class="satellite satellite-small" aria-hidden="true"><span class="satellite-body"></span><span class="solar-panel left"></span><span class="solar-panel right"></span></div>
+            <div class="map-label label-seattle">LONDON <small>LHR-07</small></div><div class="map-label label-tacoma">SINGAPORE <small>SGP-03</small></div><div class="map-label label-spokane">TOKYO <small>TYO-11</small></div><div class="map-label label-portland">NEW YORK <small>NYC-02</small></div><div class="map-label label-boise">DUBAI <small>DXB-05</small></div><div class="map-label label-eugene">SAO PAULO <small>SAO-04</small></div>
+            <button class="map-node node-seattle online-node" aria-label="London station online"><span></span></button><button class="map-node node-tacoma online-node" aria-label="Singapore station online"><span></span></button><button class="map-node node-spokane standby-node" aria-label="Tokyo station standby"><span></span></button><button class="map-node node-portland online-node" aria-label="New York station online"><span></span></button><button class="map-node node-boise alert-node" aria-label="Dubai station exception"><span></span></button><button class="map-node node-eugene online-node" aria-label="Sao Paulo station online"><span></span></button>
+            <div class="map-scale"><span>0</span><i></i><span>10,000 km</span></div>
+          </div>
+          <div class="map-footer"><span><b class="live-pulse"></b> Live data · Updated 18 sec ago</span><button class="text-button">Open full topology <span>↗</span></button></div>
+        </article>
+
+        <article class="panel queue-panel" id="transfers">
+          <div class="panel-heading"><div><p class="eyebrow">Priority queue</p><h2>Trade downlink activity</h2></div><button class="panel-menu" aria-label="Queue options">•••</button></div>
+          <div class="queue-list">
+            <div class="queue-row"><span class="queue-status processing"></span><div class="queue-info"><strong>Customs ledger · LHR-07</strong><small>London · EU-APAC trade lane</small></div><span class="queue-value">78<span>%</span></span><span class="queue-time">Now</span></div>
+            <div class="queue-row"><span class="queue-status queued"></span><div class="queue-info"><strong>Commodity index · SGP-03</strong><small>Singapore · 48.2 GB package</small></div><span class="queue-value">—</span><span class="queue-time">+04m</span></div>
+            <div class="queue-row"><span class="queue-status queued"></span><div class="queue-info"><strong>Port telemetry · NYC-02</strong><small>New York · 12.8 GB package</small></div><span class="queue-value">—</span><span class="queue-time">+11m</span></div>
+            <div class="queue-row"><span class="queue-status paused"></span><div class="queue-info"><strong>Settlement archive · DXB-05</strong><small>Dubai · Link quality unstable</small></div><span class="queue-value">32<span>%</span></span><span class="queue-time">Paused</span></div>
+          </div>
+          <button class="full-button" id="queueButton">View full queue <span>→</span></button>
+        </article>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="panel terminal-panel" id="terminals"><div class="panel-heading"><div><p class="eyebrow">Ground station health</p><h2>Station status</h2></div><button class="text-button">View all <span>→</span></button></div><div class="table-wrap"><table><thead><tr><th>Station</th><th>Link</th><th>Last downlink</th><th>Uptime</th><th>State</th><th></th></tr></thead><tbody><tr><td><b>LHR-07</b><span>London trade gateway</span></td><td><span class="link-bars"><i></i><i></i><i></i><i></i></span> 20 Gbps</td><td>Today, 08:39</td><td>99.99%</td><td><span class="pill good">Operational</span></td><td><button class="row-more" aria-label="London options">•••</button></td></tr><tr><td><b>SGP-03</b><span>Singapore exchange</span></td><td><span class="link-bars"><i></i><i></i><i></i><i></i></span> 20 Gbps</td><td>Today, 08:36</td><td>99.98%</td><td><span class="pill good">Operational</span></td><td><button class="row-more" aria-label="Singapore options">•••</button></td></tr><tr><td><b>DXB-05</b><span>Dubai settlement hub</span></td><td><span class="link-bars warning"><i></i><i></i><i></i><i></i></span> 4 Gbps</td><td>Today, 07:58</td><td>96.42%</td><td><span class="pill warn">Degraded</span></td><td><button class="row-more" aria-label="Dubai options">•••</button></td></tr></tbody></table></div></article>
+        <article class="panel incident-panel" id="incidents"><div class="panel-heading"><div><p class="eyebrow">Attention required</p><h2>Active exceptions <span class="count-badge">2</span></h2></div><button class="text-button">Open log <span>→</span></button></div><div class="incident"><span class="incident-mark high">!</span><div><strong>DXB-05 link degradation</strong><p>Packet loss above threshold · 12 min ago</p></div><span class="incident-arrow">›</span></div><div class="incident"><span class="incident-mark medium">i</span><div><strong>TYO-11 scheduled standby</strong><p>Payload maintenance · 2 hrs remaining</p></div><span class="incident-arrow">›</span></div><div class="incident-footer"><span>On-call: <b>Orbital Trade Desk</b></span><span class="on-call-dot"></span></div></article>
+      </section>
+      <footer class="page-footer"><span>ORBITALIS TRADE OPS · INDEPENDENT NETWORK FABRIC</span><span>Build 4.8.2 &nbsp;·&nbsp; All systems nominal</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status">Report export prepared</div>
+  <script src="app.js"></script>
+</body>
+</html>
