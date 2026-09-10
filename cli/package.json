@@ -1,0 +1,41 @@
+{
+  "name": "getsum-cli",
+  "version": "1.0.0",
+  "description": "Standalone CLI tool for terminal background network flow visualization with IP address bandwidth monitoring",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "getsum": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "network",
+    "bandwidth",
+    "terminal",
+    "cli",
+    "visualization",
+    "ip-address",
+    "remote-api"
+  ],
+  "author": "NUER0T0E",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "blessed": "^0.1.81",
+    "os": "builtin",
+    "net": "builtin",
+    "http": "builtin",
+    "https": "builtin",
+    "dns": "builtin"
+  },
+  "devDependencies": {
+    "eslint": "^8.50.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
